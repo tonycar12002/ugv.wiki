@@ -2,7 +2,7 @@
 ## How to use
 * Open sensors and odometry
 	```
-        $ cp Subt/settings /usr/local/zed
+	$ cp Subt/settings /usr/local/zed
 	$ roslaunch ugv sensors.launch
 	$ roslaunch ugv wheel_odometry.launch
 	```
