@@ -2,13 +2,14 @@
 ## How to use
 * Open sensors and odometry
 	```
-	$ roslaunch subt sensors.launch
-	$ roslaunch subt wheel_odometry.launch
+        $ cp Subt/settings /usr/local/zed
+	$ roslaunch ugv sensors.launch
+	$ roslaunch ugv wheel_odometry.launch
 	```
 * Open avoid obstacles waypoint navagation  
 	* using rviz 2D Nav Goal to set the waypoints and rosservie to start
 		```
-		$ roslaunch sub a_star.launch odom_topic:=/husky_velocity_controller/odom
+		$ roslaunch ugv a_star.launch odom_topic:=/husky_velocity_controller/odom
 		$ rosservice call /StartWaypt
 		```
 	* Rviz could visualize the goal point, waypoint list and ideal path
