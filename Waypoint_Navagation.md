@@ -14,6 +14,7 @@
 		```
 	* Rviz could visualize the goal point, waypoint list and ideal path
 ## Demo video in gazebo
+* [gazebo github](https://github.com/tonycar12002/husky_gazebo)
 * [video](https://drive.google.com/file/d/1_ODtVj0rFam4BUXWaUhdomqLbCqK1-CC/view?usp=sharing)	
 ## System
 * System flowchart
